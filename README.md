@@ -1,25 +1,18 @@
 <h1 align="center">Hi 👋, I'm Cory Smith</h1>
-<h3 align="center">Full-Stack Developer | React, TypeScript, C#, and .NET</h3>
+<h3 align="center">Full-stack developer untangling systems and shipping features</h3>
 
-I build and maintain business applications with a focus on clean architecture, reliable integrations, and practical user experiences.
+I build business apps, connect systems that do not always want to talk to each other, and try to leave the codebase cleaner than I found it.
 
-### What I work on
+- 🧩 System decoupling, integrations, webhooks, and workflow automation
+- 🛠️ React and TypeScript up front, C# and .NET in the back
+- 🌱 Learning Blazor Hybrid and better ways to build with AI
+- 💬 Ask me about React, TypeScript, C#, or .NET
+- 📫 coryevansmith@gmail.com
 
-- **System decoupling and modernization** - breaking apart tightly coupled systems into cleaner, more maintainable services
-- **Event-driven integrations** - webhook and messaging flows that connect internal systems reliably
-- **Compliance workflows** - identity verification and business-rule workflows with auditability in mind
-- **Document workflows** - third-party signing integrations and process automation
-- **Application architecture** - full-stack features across React, TypeScript, C#, and .NET, with attention to API contracts, testing, and production reliability
-- **Technical leadership** - mentoring developers, delegating scoped work, and communicating technical status, risks, and tradeoffs to stakeholders
-
-- 🌱 Currently learning **Blazor Hybrid** and AI-assisted development workflows
-- 💬 Ask me about **React, TypeScript, C#, and .NET**
-- 📫 Reach me at **coryevansmith@gmail.com**
-
-<h3 align="left">Stacks I work on:</h3>
+### Stacks I work on
 
 - **Frontend:** React, TypeScript, Material UI, Redux Toolkit, Redux Saga
-- **Backend:** C#, .NET, REST APIs, SOAP services, WebSockets, webhooks
-- **Data:** SQL Server, MySQL, Dapper, Entity Framework Core
+- **Backend:** C#, .NET, REST, SOAP, WebSockets, webhooks
+- **Data:** SQL Server, MySQL, Dapper, EF Core
 - **Cross-platform:** Blazor, .NET MAUI, Blazor Hybrid
-- **Tools and delivery:** Git, Docker, Azure, Postman
+- **Tools:** Git, Docker, Azure, Postman
