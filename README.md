@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Cory Smith</h1>
-<h3 align="center">Full-stack developer untangling systems and shipping features</h3>
+<h3 align="center">Full-stack software engineer untangling systems and shipping features</h3>
 
 I build business apps, connect systems that do not always want to talk to each other, and try to leave the codebase cleaner than I found it.
 
@@ -7,6 +7,8 @@ I build business apps, connect systems that do not always want to talk to each o
 - 🛠️ React and TypeScript up front, C# and .NET in the back
 - 🌱 Learning Blazor Hybrid and better ways to build with AI
 - 💬 Ask me about React, TypeScript, C#, or .NET
+- 🌐 [coryevansmith.com](https://coryevansmith.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/coryevansmith/)
 - 📫 coryevansmith@gmail.com
 
 ### Stacks I work on
