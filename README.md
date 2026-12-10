@@ -16,3 +16,7 @@ I build business apps, connect systems that do not always want to talk to each o
 - **Data:** SQL Server, MySQL, Dapper, EF Core
 - **Cross-platform:** Blazor, .NET MAUI, Blazor Hybrid
 - **Tools:** Git, Docker, Azure, Postman
+
+### Off the clock
+
+Pickleball, gaming, PC building, fishing, disc golf, and making music. Usually chasing a side project or a better cup of coffee.
